@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Integrador - Mi Emprendimiento Web</title>
+</head>
+<body>
+
+    <!-- Encabezado principal -->
+    <header>
+        <h1>Nombre de Tu Proyecto o Emprendimiento</h1>
+        <p>Innovación y calidad al servicio de nuestros clientes</p>
+    </header>
+
+    <!-- Menú de navegación con enlaces internos -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#quienes-somos">Quiénes Somos</a></li>
+            <li><a href="#servicios">Servicios o Productos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Sección 1: Inicio -->
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>
+                Bienvenido a nuestro sitio web oficial. Aquí encontrarás soluciones modernas, 
+                accesibles y diseñadas para satisfacer las necesidades de nuestros usuarios 
+                mediante tecnología y atención personalizada.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Sección 2: Quiénes Somos (mínimo 100 palabras + imagen) -->
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+            <p>
+                Somos un emprendimiento dedicado a ofrecer productos y servicios de alta calidad, 
+                nacido con el propósito de transformar la experiencia de nuestros clientes a través 
+                de soluciones prácticas, eficientes y sostenibles. Desde nuestros inicios, nos hemos 
+                enfocado en comprender las verdaderas necesidades del mercado local y nacional, 
+                combinando creatividad, compromiso y herramientas digitales modernas para brindar 
+                resultados confiables. Nuestro equipo de trabajo está conformado por profesionales 
+                apasionados por la mejora continua, la transparencia y la excelencia en cada entrega. 
+                Creemos firmemente que el crecimiento empresarial debe ir de la mano con la confianza 
+                de quienes nos eligen día a día, consolidándonos así como un referente de innovación, 
+                responsabilidad y cercanía con nuestra comunidad.
+            </p>
+            <!-- Asegúrate de tener una imagen en la carpeta img/ o usa una URL válida -->
+            <img src="img/proyecto.jpg" alt="Equipo de trabajo del proyecto" width="400">
+        </section>
+
+        <hr>
+
+        <!-- Sección 3: Servicios o Productos + Video de YouTube -->
+        <section id="servicios">
+            <h2>Servicios o Productos</h2>
+            
+            <article>
+                <h3>Catálogo Principal</h3>
+                <ul>
+                    <li><strong>Desarrollo y Diseño Web:</strong> Creación de páginas adaptables a cualquier dispositivo.</li>
+                    <li><strong>Asesoría Tecnológica:</strong> Acompañamiento en digitalización de negocios y emprendimientos.</li>
+                    <li><strong>Soporte y Mantenimiento:</strong> Actualización continua y optimización de sistemas.</li>
+                    <li><strong>Gestión de Contenidos:</strong> Estrategias digitales para posicionar tu marca en línea.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Video Presentación</h3>
+                <p>Conoce más sobre nuestra actividad en el siguiente video:</p>
+                <!-- Reemplaza el enlace src con el código de inserción de un video de YouTube de tu tema -->
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="Video relacionado con el proyecto" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Sección 4: Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Comunícate con nosotros a través de los siguientes medios:</p>
+            <ul>
+                <li><strong>Correo electrónico:</strong> <a href="mailto:contacto@miproyecto.com">contacto@miproyecto.com</a></li>
+                <li><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a></li>
+                <li><strong>Dirección:</strong> Av. Principal y Calle Secundaria, Ciudad, Ecuador</li>
+            </ul>
+            <p>Síguenos en nuestras redes sociales:</p>
+            <ul>
+                <li><a href="https://www.facebook.com" target="_blank">Facebook</a></li>
+                <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+                <li><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Informacion complementaria -->
+    <aside>
+        <h3>InformaciOn Adicional y Promociones</h3>
+        <p><strong>Horario de atencion:</strong> Lunes a viernes de 08:00 a 17:00.</p>
+        <p><strong>Promocion del mes:</strong> Obten un 15% de descuento en tu primera consulta o pedido web!</p>
+    </aside>
+
+    <hr>
+
+    <!-- Pie de pagina -->
+    <footer>
+        <p>Desarrollado por: <strong>[Anderson Caiza]</strong> | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+    </footer>
+
+</body>
+</html>
